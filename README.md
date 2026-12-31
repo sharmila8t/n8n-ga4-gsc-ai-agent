@@ -6,7 +6,14 @@ Type a question in a Google Sheet. A minute or two later, the answer appears bes
 *"What is our Google ranking for our brand name?"*
 *"Why are there no leads?"*
 
-The same workflow can also write a weekly report every Monday, save it to the sheet and email it to you.
+## Two jobs, one workflow
+
+| When | What starts it | What you get |
+|---|---|---|
+| Any time | A new question in the Sheet | The answer beside your question |
+| Every Monday, 10 AM | The clock | A full weekly report, saved in the Sheet and emailed to you |
+
+Both use the same GA4, Search Console and AI steps.
 
 ## What it does
 
