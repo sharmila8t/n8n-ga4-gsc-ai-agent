@@ -56,10 +56,12 @@ Save the file on your computer. **Don't upload your filled-in copy anywhere publ
 
 1. Create a new workflow.
 2. Open the menu at the top right and choose **Import from File**.
-3. Pick your edited file.
-4. In the workflow's settings, check the timezone. It is set to Asia/Kolkata.
+3. Pick your edited file. If n8n asks "Importing this from an AI tool?", click **Skip**.
+4. **Set the timezone.** Open the menu at the top right, choose **Settings**, pick your timezone and save. n8n doesn't carry it over when you import. If you miss this, Monday's report runs at the wrong hour and the week can start on the wrong day.
 
 ### Step 4. Connect your accounts
+
+Boxes with a red triangle still need an account. Open each one and choose or create the credential.
 
 | Nodes | Credential in n8n |
 |---|---|
