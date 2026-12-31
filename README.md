@@ -11,7 +11,7 @@ Type a question in a Google Sheet. A minute or two later, the answer appears bes
 | When | What starts it | What you get |
 |---|---|---|
 | Any time | A new question in the Sheet | The answer beside your question |
-| Every Monday, 10 AM | The clock | A full weekly report, saved in the Sheet and emailed to you |
+| Every Monday, 10 AM | The clock | A full weekly report from GA4 **and** Search Console, saved in the Sheet and emailed to you |
 
 Both use the same GA4, Search Console and AI steps.
 
